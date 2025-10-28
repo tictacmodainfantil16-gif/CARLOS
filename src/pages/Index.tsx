@@ -1,18 +1,19 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+"use client";
 
-import { MadeWithDyad } from "@/components/made-with-dyad";
+import { DashboardLayout } from "@/components/DashboardLayout";
+import { VehicleForm } from "@/components/VehicleForm";
 
 const Index = () => {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">Welcome to Your Blank App</h1>
-        <p className="text-xl text-gray-600">
-          Start building your amazing project here!
+    <DashboardLayout>
+      <div className="container mx-auto py-8">
+        <h1 className="text-3xl font-bold mb-6">Dashboard Principal</h1>
+        <p className="text-lg text-gray-700 mb-8">
+          Bem-vindo ao AutoGest Pro! Use a navegação lateral para acessar as funcionalidades do sistema.
         </p>
+        <VehicleForm />
       </div>
-      <MadeWithDyad />
-    </div>
+    </DashboardLayout>
   );
 };
 
