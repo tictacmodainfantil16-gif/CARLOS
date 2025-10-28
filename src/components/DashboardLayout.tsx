@@ -10,6 +10,7 @@ import {
 import { Separator } from "@/components/ui/separator";
 import { SidebarNav, dashboardNavItems } from "./SidebarNav";
 import { MadeWithDyad } from "./made-with-dyad";
+import { ScrollArea } from "@/components/ui/scroll-area"; // Importação adicionada
 
 interface DashboardLayoutProps {
   children: React.ReactNode;
